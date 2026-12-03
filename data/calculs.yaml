@@ -1,16 +1,16 @@
 # Généré par calc/couts.py : ne pas éditer à la main.
 gasoil_agricole_htva:
   libelle: Gasoil agricole HTVA utilisé dans les calculs
-  valeur: 1.138264
+  valeur: 1.130083
   bas: 0.630661
-  haut: 1.479744
+  haut: 1.469107
   unite: €/L
   formule: Prix saisi, sinon (gasoil chauffage TVAC − écart) ÷ (1 + TVA)
 gasoil_kwh_utile:
   libelle: 'Gasoil : coût du kWh utile (à l''arbre)'
-  valeur: 0.344929
+  valeur: 0.342449
   bas: 0.191109
-  haut: 0.448407
+  haut: 0.445184
   unite: €/kWh
   formule: Prix du litre ÷ (énergie du litre × rendement du moteur)
 gasoil_kwh_utile_fev2026:
@@ -38,23 +38,23 @@ reseau_kwh_utile:
   formule: kWh réseau ÷ rendement de la chaîne électrique
 ratio_gasoil_pv:
   libelle: Le kWh utile au gasoil coûte … fois celui du PV
-  valeur: 3.855412
+  valeur: 3.827699
   bas: 2.13611
-  haut: 5.012035
+  haut: 4.976009
   unite: fois
   formule: Gasoil ÷ PV
 ratio_gasoil_reseau:
   libelle: Le kWh utile au gasoil coûte … fois celui du réseau
-  valeur: 0.653049
+  valeur: 0.648355
   bas: 0.456434
-  haut: 0.653049
+  haut: 0.648355
   unite: fois
   formule: Gasoil ÷ réseau
 tracteur_gasoil_eur_h:
   libelle: 'Tracteur compact : énergie par heure au gasoil'
-  valeur: 7.967851
+  valeur: 7.910579
   bas: 4.414628
-  haut: 10.358207
+  haut: 10.283752
   unite: €/h
   formule: Consommation × prix du gasoil
 tracteur_pv_eur_h:
@@ -71,9 +71,9 @@ tracteur_reseau_eur_h:
   formule: Consommation (côté batterie) × prix du réseau ÷ rendement de la recharge
 tracteur_economie_an:
   libelle: 'Tracteur compact : économie d''énergie par an (électrique sur PV)'
-  valeur: 3933.556474
+  valeur: 3893.465565
   bas: 1446.300275
-  haut: 5606.805234
+  haut: 5554.687052
   unite: €/an
   formule: (Gasoil − PV) × heures par an, hors surcoût d'achat et entretien
 batterie_journee_lourde:
@@ -103,9 +103,9 @@ valeur_n_fixe:
   formule: kg N fixés × prix du kg N
 mazout_kwh:
   libelle: 'Mazout : prix du kWh'
-  valeur: 0.14009
+  valeur: 0.13929
   bas: 0.07882
-  haut: 0.182117
+  haut: 0.181077
   unite: €/kWh
   formule: Prix TVAC ÷ énergie du litre
 plaquettes_kwh:
@@ -117,16 +117,16 @@ plaquettes_kwh:
   formule: Prix du MAP ÷ énergie du MAP
 ratio_mazout_plaquettes:
   libelle: Le kWh de mazout coûte … fois celui des plaquettes
-  valeur: 3.681735
+  valeur: 3.66071
   bas: 2.084634
-  haut: 3.681735
+  haut: 3.66071
   unite: fois
   formule: Mazout ÷ plaquettes
 chauffage_economie_an:
   libelle: 'Ferme type : économie annuelle de combustible, plaquettes au lieu de mazout'
-  valeur: 8163.2
+  valeur: 8099.2
   bas: 3280.8
-  haut: 10612.16
+  haut: 10528.96
   unite: €/an
   formule: Litres de mazout × énergie du litre × (kWh mazout − kWh plaquettes), même
     rendement de chaudière, hors entretien
@@ -282,9 +282,9 @@ microbiometh_retour_ans:
     ni entretien
 valet_gasoil_eur_h:
   libelle: 'Chargeur de cour : énergie par heure au gasoil'
-  valeur: 3.52862
+  valeur: 3.503256
   bas: 1.95505
-  haut: 4.587206
+  haut: 4.554233
   unite: €/h
   formule: Consommation × prix du gasoil
 valet_pv_eur_h:
@@ -303,16 +303,16 @@ valet_reseau_eur_h:
     mesure)
 valet_economie_an_pv:
   libelle: 'Chargeur de cour : économie d''énergie par an (électrique sur PV)'
-  valeur: 928.38595
+  valeur: 920.77686
   bas: 456.314876
-  haut: 1245.961736
+  haut: 1236.069917
   unite: €/an
   formule: (Gasoil − PV) × heures par an, hors surcoût d'achat et entretien
 valet_economie_an_reseau:
   libelle: 'Chargeur de cour : économie d''énergie par an (électrique sur réseau)'
-  valeur: 289.92295
+  valeur: 282.31386
   bas: -22.821124
-  haut: 376.899836
+  haut: 367.008017
   unite: €/an
   formule: (Gasoil − réseau) × heures par an, hors surcoût d'achat et entretien
 huile_cout_litre:
@@ -332,9 +332,9 @@ huile_cout_eq_gasoil:
   formule: Coût du litre × énergie du gasoil ÷ énergie de l'huile
 huile_ecart_gasoil:
   libelle: 'Huile de colza : écart avec le gasoil agricole HTVA'
-  valeur: 0.138686
+  valeur: 0.146868
   bas: 0.716396
-  haut: 0.116462
+  haut: 0.127098
   unite: €/L
   formule: 'Négatif : l''huile revient moins cher (hors accises)'
 part_surface_colza:
@@ -349,37 +349,37 @@ gasoil_economise_semis_direct:
   formule: Labour − semis direct
 valeur_gasoil_economise:
   libelle: Valeur de ce gasoil
-  valeur: 33.009669
+  valeur: 32.772397
   bas: 18.289174
-  haut: 42.91257
+  haut: 42.604116
   unite: €/ha/an
   formule: Litres économisés × prix du gasoil
 gasoil_eur_foin_ha:
   libelle: 'Foin récolté au champ : gasoil par hectare'
-  valeur: 86.508099
+  valeur: 85.886281
   bas: 47.930248
-  haut: 112.460529
+  haut: 111.652165
   unite: €/ha
   formule: Litres par hectare × prix du gasoil
 gasoil_eur_enrubannage_ha:
   libelle: 'Enrubannage : gasoil par hectare'
-  valeur: 138.868264
+  valeur: 137.870083
   bas: 76.940661
-  haut: 180.528744
+  haut: 179.231107
   unite: €/ha
   formule: Litres par hectare × prix du gasoil
 gasoil_eur_ensilage_herbe_ha:
   libelle: 'Ensilage d''herbe : gasoil par hectare'
-  valeur: 204.887603
+  valeur: 203.414876
   bas: 113.519008
-  haut: 266.353884
+  haut: 264.439339
   unite: €/ha
   formule: Litres par hectare × prix du gasoil
 gasoil_eur_mais_ensilage_ha:
   libelle: 'Maïs ensilage : gasoil par hectare'
-  valeur: 530.43124
+  valeur: 526.618512
   bas: 293.888099
-  haut: 689.560612
+  haut: 684.604066
   unite: €/ha
   formule: Litres par hectare × prix du gasoil
 sechage_grange_reseau_tms:
@@ -411,9 +411,9 @@ mais_meca_gasoil_supp_l_ha:
   formule: (Herse + binages) − passages de pulvérisateur
 mais_meca_gasoil_supp_eur_ha:
   libelle: 'Maïs : coût du gasoil en plus pour le désherbage mécanique'
-  valeur: 7.922321
+  valeur: 7.865375
   bas: 4.389402
-  haut: 10.299017
+  haut: 10.224988
   unite: €/ha
   formule: Gasoil en plus × prix du gasoil agricole
 glyphosate_energie_kwh_ha:
@@ -428,9 +428,9 @@ glyphosate_eq_gasoil_l_ha:
   formule: Énergie du traitement ÷ énergie d'un litre de gasoil
 sd_sans_glyphosate_gasoil_eur_ha:
   libelle: 'Semis direct sans glyphosate (labour fréquent) : coût du gasoil en plus'
-  valeur: 34.773979
+  valeur: 34.524025
   bas: 19.266698
-  haut: 45.206173
+  haut: 44.881232
   unite: €/ha/an
   formule: Gasoil en plus × prix du gasoil agricole
 farmdroid_amort_eur_ha:
@@ -465,30 +465,30 @@ sechage_kwh_t_point:
   formule: Énergie par tonne ÷ points retirés
 propane_kwh_htva:
   libelle: 'Propane en vrac : prix du kWh HTVA'
-  valeur: 0.112952
+  valeur: 0.112594
   bas: 0.090206
-  haut: 0.146837
+  haut: 0.146372
   unite: €/kWh
   formule: Prix TVAC ÷ (1 + TVA) ÷ énergie du litre
 mazout_kwh_htva:
   libelle: 'Mazout (gasoil de chauffage) : prix du kWh HTVA'
-  valeur: 0.115777
+  valeur: 0.115116
   bas: 0.06514
-  haut: 0.15051
+  haut: 0.14965
   unite: €/kWh
   formule: Prix TVAC ÷ (1 + TVA) ÷ énergie du litre
 sechage_propane_eur_t:
   libelle: 'Maïs grain : énergie de séchage au propane par tonne humide'
-  valeur: 22.590354
+  valeur: 22.518811
   bas: 18.041199
-  haut: 29.36746
+  haut: 29.274454
   unite: €/t
   formule: Énergie par tonne × prix du kWh de propane HTVA
 sechage_mazout_eur_t:
   libelle: 'Maïs grain : énergie de séchage au mazout par tonne humide'
-  valeur: 23.155372
+  valeur: 23.02314
   bas: 13.028099
-  haut: 30.101983
+  haut: 29.930083
   unite: €/t
   formule: Énergie par tonne × prix du kWh de mazout HTVA
 sechage_plaquettes_eur_t:
@@ -514,9 +514,9 @@ sechage_pac_pv_eur_t:
     le PV produit pendant le séchage)
 sechage_propane_eur_t_point:
   libelle: 'Maïs grain : énergie de séchage au propane par tonne et par point'
-  valeur: 1.328844
+  valeur: 1.324636
   bas: 1.061247
-  haut: 1.727498
+  haut: 1.722027
   unite: €/t/point
   formule: Coût par tonne ÷ points retirés
 sechage_map_t:
@@ -531,16 +531,16 @@ sechage_map_an:
   formule: Plaquettes par tonne × tonnage séché
 sechage_economie_plaquettes_t:
   libelle: 'Maïs grain : économie d''énergie par tonne, plaquettes au lieu de propane'
-  valeur: 13.637413
+  valeur: 13.56587
   bas: 9.144728
-  haut: 17.728637
+  haut: 17.635631
   unite: €/t
   formule: Coût propane − coût plaquettes, hors main-d'œuvre, entretien et amortissement
 sechage_economie_plaquettes_an:
   libelle: 'Exploitation type : économie annuelle, plaquettes au lieu de propane'
-  valeur: 6818.706419
+  valeur: 6782.934864
   bas: 4572.364188
-  haut: 8864.318345
+  haut: 8817.815323
   unite: €/an
   formule: Économie par tonne × tonnage séché
 moisson_heures_an:
@@ -550,67 +550,67 @@ moisson_heures_an:
   formule: Surface battue par an ÷ débit de chantier
 moisson_gasoil_eur_ha:
   libelle: 'Moisson : gasoil de la moissonneuse par hectare'
-  valeur: 23.732814
+  valeur: 23.562223
   bas: 13.149285
-  haut: 30.852658
+  haut: 30.63089
   unite: €/ha
   formule: Litres par hectare × prix du gasoil agricole
 ensileuse_gasoil_eur_ha:
   libelle: 'Maïs ensilage : gasoil de l''ensileuse par hectare'
-  valeur: 33.464975
+  valeur: 33.22443
   bas: 18.541438
-  haut: 43.504468
+  haut: 43.191759
   unite: €/ha
   formule: Litres par hectare × prix du gasoil agricole
 hvo_agricole_htva:
   libelle: HVO100 hors accises, HTVA (estimation)
-  valeur: 2.002397
+  valeur: 1.994959
   bas: 1.84595
-  haut: 2.603116
+  haut: 2.593446
   unite: €/L
   formule: 'Diesel XTL HTVA − (diesel B7 HTVA − gasoil agricole HTVA) : on retire
     au prix routier du XTL le même écart que celui qui sépare le diesel routier du
     gasoil agricole'
 hvo_surcout_litre:
   libelle: 'HVO100 : surcoût par litre de gasoil remplacé'
-  valeur: 0.934216
+  valeur: 0.9347
   bas: 1.279898
-  haut: 1.214481
+  haut: 1.215109
   unite: €/L
   formule: Prix du HVO × (1 + consommation en plus) − prix du gasoil agricole
 hvo_ratio_gasoil:
   libelle: 'HVO100 : coût par litre de gasoil remplacé, rapporté au gasoil agricole'
-  valeur: 1.820737
+  valeur: 1.827107
   bas: 3.029454
-  haut: 1.820737
+  haut: 1.827107
   unite: fois
   formule: Prix du HVO × (1 + consommation en plus) ÷ prix du gasoil agricole
 moisson_hvo_surcout_ha:
   libelle: 'Moisson au HVO100 : surcoût par hectare'
-  valeur: 19.478406
+  valeur: 19.488486
   bas: 26.685863
-  haut: 25.321928
+  haut: 25.335032
   unite: €/ha
   formule: Litres de gasoil par hectare × surcoût du HVO par litre remplacé
 ensileuse_hvo_surcout_ha:
   libelle: 'Maïs ensilage au HVO100 : surcoût de l''ensileuse par hectare'
-  valeur: 27.465954
+  valeur: 27.480168
   bas: 37.628987
-  haut: 35.70574
+  haut: 35.724218
   unite: €/ha
   formule: Litres de gasoil par hectare × surcoût du HVO par litre remplacé
 moisson_hvo_surcout_an:
   libelle: 'Moissonneuse au HVO100 : surcoût par an'
-  valeur: 5843.521804
+  valeur: 5846.545915
   bas: 8005.758992
-  haut: 7596.578345
+  haut: 7600.50969
   unite: €/an
   formule: Surcoût par hectare × surface battue par an
 moisson_huile_ecart_ha:
   libelle: 'Moisson à l''huile de colza : écart avec le gasoil par hectare'
-  valeur: 2.891601
+  valeur: 3.062192
   bas: 14.936848
-  haut: 2.42823
+  haut: 2.649998
   unite: €/ha
   formule: 'Litres de gasoil par hectare × écart huile − gasoil (négatif : l''huile
     revient moins cher, hors accises)'
@@ -706,24 +706,24 @@ ratio_energie_mat_soja_colza:
   formule: (MJ/kg soja ÷ MAT soja) ÷ (MJ/kg colza ÷ MAT colza)
 diesel_routier_htva:
   libelle: Diesel routier B7 HTVA (assujetti qui récupère la TVA)
-  valeur: 1.938678
+  valeur: 1.93
   bas: 1.429008
-  haut: 2.520281
+  haut: 2.509
   unite: €/L
   formule: Prix maximum TVAC ÷ (1 + TVA)
 utilitaire_diesel_eur_100km:
   libelle: 'Utilitaire diesel : carburant aux 100 km, HTVA'
-  valeur: 15.509421
+  valeur: 15.44
   bas: 11.432066
-  haut: 20.162248
+  haut: 20.072
   unite: €/100 km
   formule: Consommation × prix HTVA
 utilitaire_diesel_eur_100km_tvac:
   libelle: 'Utilitaire diesel : carburant aux 100 km, TVAC (agriculteur au régime
     forfaitaire)'
-  valeur: 18.7664
+  valeur: 18.6824
   bas: 13.8328
-  haut: 24.39632
+  haut: 24.28712
   unite: €/100 km
   formule: Consommation × prix TVAC
 utilitaire_reseau_eur_100km:
@@ -748,9 +748,9 @@ utilitaire_mix_eur_100km:
   formule: Consommation × (part PV × kWh PV + (1 − part PV) × kWh réseau)
 utilitaire_diesel_eur_an:
   libelle: 'Utilitaire diesel : carburant par an, HTVA'
-  valeur: 2326.413223
+  valeur: 2316.0
   bas: 1714.809917
-  haut: 3024.33719
+  haut: 3010.8
   unite: €/an
   formule: Coût aux 100 km × km par an ÷ 100
 utilitaire_mix_eur_an:
@@ -763,16 +763,16 @@ utilitaire_mix_eur_an:
 utilitaire_economie_an:
   libelle: 'Utilitaire électrique : économie d''énergie par an face au diesel (recharge
     mixte)'
-  valeur: 1434.684056
+  valeur: 1424.270833
   bas: 981.143251
-  haut: 1903.839273
+  haut: 1890.302083
   unite: €/an
   formule: Carburant diesel − électricité, hors achat, entretien et assurance
 utilitaire_economie_an_reseau:
   libelle: 'Utilitaire électrique : économie d''énergie par an, tout sur le réseau'
-  valeur: 801.288223
+  valeur: 790.875
   bas: 505.809917
-  haut: 1041.67469
+  haut: 1028.1375
   unite: €/an
   formule: (Diesel − réseau) aux 100 km × km par an ÷ 100
 utilitaire_litres_an:
@@ -788,26 +788,26 @@ utilitaire_kwh_an:
 utilitaire_surcout_rembourse:
   libelle: 'Utilitaire électrique : surcoût d''achat que l''économie d''énergie rembourse
     sur la durée de détention (recharge mixte)'
-  valeur: 8608.104339
+  valeur: 8545.625
   bas: 5886.859504
-  haut: 11423.03564
+  haut: 11341.8125
   unite: €
   formule: Économie d'énergie par an × durée de détention, sans frais financiers,
     entretien ni écart de revente
 utilitaire_prix_max_neuf:
   libelle: Prix du diesel neuf équivalent jusqu'auquel l'électrique neuf se rembourse
     par l'énergie
-  valeur: 24594.583825
+  valeur: 24416.071429
   bas: 16819.598583
-  haut: 32637.244687
+  haut: 32405.178571
   unite: €
   formule: Surcoût remboursé ÷ écart de prix en neuf
 utilitaire_prix_max_occasion:
   libelle: Prix du diesel d'occasion équivalent jusqu'auquel l'électrique d'occasion
     se rembourse par l'énergie
-  valeur: 57387.362259
+  valeur: 56970.833333
   bas: 39245.730028
-  haut: 76153.570937
+  haut: 75612.083333
   unite: €
   formule: Surcoût remboursé ÷ écart de prix en occasion de trois ans
 paillage_pe_ha:
@@ -868,9 +868,9 @@ irr_elec_kwh_m3:
   formule: Énergie hydraulique ÷ rendement de l'électropompe
 irr_gasoil_eur_ha_mm:
   libelle: 'Irrigation au diesel : coût de l''énergie par hectare et par mm'
-  valeur: 1.264738
+  valeur: 1.255647
   bas: 0.700735
-  haut: 1.64416
+  haut: 1.632342
   unite: €/ha/mm
   formule: Gasoil par ha et par mm × prix du gasoil
 irr_reseau_eur_ha_mm:
@@ -889,9 +889,9 @@ irr_pv_eur_ha_mm:
   formule: kWh par m³ × 10 m³ × coût de production PV
 irr_ratio_reseau_gasoil:
   libelle: 'Irrigation : le m³ pompé sur réseau coûte … fois le m³ pompé au diesel'
-  valeur: 1.082722
+  valeur: 1.090561
   bas: 1.54912
-  haut: 1.082722
+  haut: 1.090561
   unite: fois
   formule: Coût réseau ÷ coût diesel, par m³
 irr_volume_an:
@@ -911,9 +911,9 @@ irr_gasoil_l_an:
   formule: Volume × gasoil par m³
 irr_gasoil_eur_an:
   libelle: 'Exploitation type : coût du gasoil d''irrigation par an'
-  valeur: 1264.738292
+  valeur: 1255.647383
   bas: 700.734619
-  haut: 1644.15978
+  haut: 1632.341598
   unite: €/an
   formule: Gasoil par an × prix du gasoil
 irr_elec_kwh_an:
@@ -936,9 +936,9 @@ irr_pv_eur_an:
 irr_economie_pv_an:
   libelle: 'Exploitation type : économie d''énergie par an, électropompe sur PV au
     lieu du diesel'
-  valeur: 1032.789171
+  valeur: 1023.698262
   bas: 468.785498
-  haut: 1412.210659
+  haut: 1400.392477
   unite: €/an
   formule: Coût du gasoil − coût du PV, hors investissement
 irr_puissance_elec_kw:
@@ -963,32 +963,32 @@ tonne_gasoil_l_an:
   formule: Heures par an × consommation du tracteur
 tonne_gasoil_eur_an:
   libelle: 'Tonne à eau : coût du gasoil par an'
-  valeur: 1434.213223
+  valeur: 1423.904132
   bas: 794.633058
-  haut: 1864.47719
+  haut: 1851.075372
   unite: €/an
   formule: Gasoil par an × prix du gasoil
 tonne_cout_an:
   libelle: 'Tonne à eau : gasoil et main-d''œuvre par an'
-  valeur: 5934.213223
+  valeur: 5923.904132
   bas: 5294.633058
-  haut: 6364.47719
+  haut: 6351.075372
   unite: €/an
   formule: Heures par an × (consommation × prix du gasoil + coût horaire de la main-d'œuvre),
     hors usure du tracteur et de la tonne
 abreuv_solaire_retour_ans:
   libelle: 'Pompe solaire au lieu de la tonne à eau : temps de retour simple'
-  valeur: 2.022172
+  valeur: 2.025691
   bas: 2.266446
-  haut: 1.885465
+  haut: 1.889444
   unite: ans
   formule: Investissement ÷ (gasoil + main-d'œuvre de la tonne), sans aide ni entretien
 abreuv_solaire_retour_gasoil_ans:
   libelle: 'Pompe solaire au lieu de la tonne à eau : temps de retour sur le seul
     gasoil'
-  valeur: 8.366957
+  valeur: 8.427534
   bas: 15.10131
-  haut: 6.436121
+  haut: 6.482718
   unite: ans
   formule: Investissement ÷ coût du gasoil de la tonne
 pdt_part_agriculteur_long:
@@ -1034,9 +1034,9 @@ farine_valeur_tonne_ble:
 farine_ecart_tonne_ble:
   libelle: 'Farine sur meule : chiffre d''affaires en plus de la vente du blé, par
     tonne'
-  valeur: 846.8
+  valeur: 845.9
   bas: 892.3
-  haut: 785.84
+  haut: 784.67
   unite: €/t de blé
   formule: Chiffre d'affaires de la farine − prix du blé, avant main-d'œuvre, sacs,
     énergie et amortissement
@@ -1183,9 +1183,9 @@ mildiou_gasoil_evite_l_ha:
   formule: Traitements évités × gasoil d'un passage de pulvérisateur
 mildiou_gasoil_evite_eur_ha:
   libelle: 'Pomme de terre : valeur du gasoil évité avec une variété résistante'
-  valeur: 8.878463
+  valeur: 8.814645
   bas: 4.919157
-  haut: 11.542002
+  haut: 11.459038
   unite: €/ha
   formule: Gasoil évité × prix du gasoil agricole HTVA
 avertissement_passages_evites_eur_ha:
@@ -1214,17 +1214,17 @@ haie_eco_regime_2025_eur_km:
   formule: 1 000 m × coefficient de la haie (HE/m) × montant payé par HE en 2025
 semence_ferme_froment_eur_kg:
   libelle: 'Semence de ferme de froment : coût du kg'
-  valeur: 0.3712
+  valeur: 0.3721
   bas: 0.3257
-  haut: 0.43216
+  haut: 0.43333
   unite: €/kg
   formule: Prix du grain ÷ 1 000 + triage et traitement à façon + rémunération de
     l'obtenteur
 semence_ferme_froment_eur_ha:
   libelle: 'Semence de ferme de froment : coût par hectare'
-  valeur: 55.68
+  valeur: 55.815
   bas: 48.855
-  haut: 64.824
+  haut: 64.9995
   unite: €/ha
   formule: Dose de semis × coût du kg de semence de ferme
 semence_certifiee_froment_eur_ha:
@@ -1235,16 +1235,16 @@ semence_certifiee_froment_eur_ha:
 semence_ferme_froment_economie_ha:
   libelle: 'Semence de ferme au lieu de semence certifiée (froment) : économie par
     hectare'
-  valeur: 38.07
+  valeur: 37.935
   bas: 44.895
-  haut: 28.926
+  haut: 28.7505
   unite: €/ha
   formule: Coût de la semence certifiée − coût de la semence de ferme
 semence_ferme_froment_economie_part:
   libelle: 'Semence de ferme de froment : économie en part du coût de la semence certifiée'
-  valeur: 0.40608
+  valeur: 0.40464
   bas: 0.47888
-  haut: 0.308544
+  haut: 0.306672
   unite: '%'
   formule: Économie ÷ coût de la semence certifiée
 semence_froment_energie_kwh_ha:
@@ -1270,9 +1270,9 @@ tank_kwh_an:
   formule: kWh par 1 000 L × lait livré ÷ 1 000
 froment_perte_equilibre_t_ha:
   libelle: 'Froment : perte de rendement qui annule l''économie du traitement unique'
-  valeur: 0.393701
+  valeur: 0.391965
   bas: 0.507292
-  haut: 0.302847
+  haut: 0.301511
   unite: t/ha
   formule: Économie du traitement unique ÷ prix du blé
 aii_taux_cuma_av:
@@ -1360,9 +1360,9 @@ chaudiere_entretien_supp_an:
     mazout
 chaudiere_gain_net_an:
   libelle: 'Ferme type : gain annuel de la chaudière à plaquettes, entretien déduit'
-  valeur: 7513.2
+  valeur: 7449.2
   bas: 2630.8
-  haut: 9962.16
+  haut: 9878.96
   unite: €/an
   formule: Économie de combustible − entretien en plus
 chaudiere_aide_green:
@@ -1374,34 +1374,34 @@ chaudiere_aide_green:
 chaudiere_retour_ans:
   libelle: 'Ferme type : temps de retour simple de la chaufferie à plaquettes, sans
     aide'
-  valeur: 4.991215
+  valeur: 5.034098
   bas: 14.254219
-  haut: 3.764244
+  haut: 3.795946
   unite: ans
   formule: Prix ÷ gain annuel net, sans frais financiers
 chaudiere_retour_green_ans:
   libelle: 'Ferme type : temps de retour simple de la chaufferie à plaquettes, aide
     GREEN déduite'
-  valeur: 2.994729
+  valeur: 3.020459
   bas: 8.552532
-  haut: 2.258546
+  haut: 2.277568
   unite: ans
   formule: (Prix − aide GREEN) ÷ gain annuel net, sans frais financiers ni coût de
     l'audit AMUREBA
 sechage_chaudiere_invest_max:
   libelle: 'Exploitation type : prix d''une installation biomasse de séchage que l''économie
     rembourse dans le temps visé, sans aide'
-  valeur: 68187.064193
+  valeur: 67829.348638
   bas: 45723.641878
-  haut: 88643.183451
+  haut: 88178.15323
   unite: €
   formule: Économie annuelle (plaquettes au lieu de propane) × temps de retour visé,
     hors entretien et main-d'œuvre
 sechage_chaudiere_invest_max_green:
   libelle: Même prix maximal avec l'aide GREEN de 40 %
-  valeur: 113645.106988
+  valeur: 113048.914397
   bas: 76206.069797
-  haut: 147738.639085
+  haut: 146963.588717
   unite: €
   formule: Prix maximal sans aide ÷ (1 − taux GREEN), si le coût reste sous le coût
     éligible maximal
@@ -1488,9 +1488,9 @@ utilitaire_ecart_neuf_net_dpi:
 utilitaire_prix_max_neuf_dpi:
   libelle: Prix du diesel neuf équivalent jusqu'auquel l'électrique neuf se rembourse
     par l'énergie, avec la déduction pour investissement (régime réel)
-  valeur: 107601.304236
+  valeur: 106820.3125
   bas: 73585.743802
-  haut: 142787.945506
+  haut: 141772.65625
   unite: €
   formule: Surcoût remboursé par l'énergie ÷ surcoût net en part du prix ; sans limite
     si le surcoût net est nul ou négatif

@@ -32,24 +32,24 @@ scenario_haut_facteur:
 
 gasoil_chauffage_2000l_tvac:
   libelle: Gasoil diesel application chauffage, ≥ 2 000 L, TVAC
-  valeur: 1.4009
+  valeur: 1.3929
   unite: €/L
   statut: sourcé
-  date: 2026-11-27
+  date: 2026-11-30
   source: https://bestat.statbel.fgov.be/bestat/api/views/939c67bb-39fa-4f49-9d05-c446187bef1d/result/CSV
-  note: "Gasoil de chauffage (H0/H7), au moins 2 000 L : moyenne des prix maximums officiels de novembre 2026 (27 jours publiés, jusqu'au 27/11/2026), TVA comprise, tarif officiel du SPF Économie publié par Statbel ; calculée par outils/maj_prix.py le 27/11/2026."
+  note: "Gasoil de chauffage (H0/H7), au moins 2 000 L : moyenne des prix maximums officiels de novembre 2026 (30 jours publiés, jusqu'au 30/11/2026), TVA comprise, tarif officiel du SPF Économie publié par Statbel ; calculée par outils/maj_prix.py le 03/12/2026."
   scenario: true
   bas: 0.7882
   bas_note: "Février 2026 (avant-crise) : moyenne des 28 prix maximums officiels du mois, même source (https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=939c67bb-39fa-4f49-9d05-c446187bef1d)."
 
 ecart_gasoil_agricole_chauffage:
   libelle: Écart entre gasoil chauffage et gasoil agricole (≥ 2 000 L)
-  valeur: 0.0236
+  valeur: 0.0255
   unite: €/L
   statut: sourcé
-  date: 2026-11-27
+  date: 2026-11-30
   source: https://bestat.statbel.fgov.be/bestat/api/views/939c67bb-39fa-4f49-9d05-c446187bef1d/result/CSV
-  note: "Écart TVA comprise entre les moyennes de novembre 2026 du gasoil de chauffage (1,4009 €/L) et du gasoil agricole (1,3772 €/L), au moins 2 000 L, prix maximums officiels (SPF Économie, Statbel) ; calculé par outils/maj_prix.py le 27/11/2026."
+  note: "Écart TVA comprise entre les moyennes de novembre 2026 du gasoil de chauffage (1,3929 €/L) et du gasoil agricole (1,3674 €/L), au moins 2 000 L, prix maximums officiels (SPF Économie, Statbel) ; calculé par outils/maj_prix.py le 03/12/2026."
   scenario: true
   bas: 0.0251
   bas_note: "Février 2026 : chauffage 0,7882 €/L moins agricole 0,7631 €/L (moyennes officielles du mois), pour que le scénario bas retombe sur le prix agricole de février."
@@ -117,7 +117,7 @@ electricite_reseau_htva:
   statut: sourcé
   date: 2026-11-01
   source: https://www.creg.be/sites/default/files/assets/Prices/Dashboard/tableaudebord202611.pdf
-  note: "CREG, tableau de bord mensuel de novembre 2026 : prix moyen « all in » hors TVA (énergie, réseau, surcharges) pour une PME de 50 000 kWh/an en Wallonie, offres des grands fournisseurs ; lu par outils/maj_prix.py le 27/11/2026. Un contrat négocié peut être moins cher : remplacer par le prix de la facture."
+  note: "CREG, tableau de bord mensuel de novembre 2026 : prix moyen « all in » hors TVA (énergie, réseau, surcharges) pour une PME de 50 000 kWh/an en Wallonie, offres des grands fournisseurs ; lu par outils/maj_prix.py le 03/12/2026. Un contrat négocié peut être moins cher : remplacer par le prix de la facture."
   scenario: true
   bas: 0.3224
   bas_note: "Février 2026, même profil, CREG (https://www.creg.be/sites/default/files/assets/Prices/Dashboard/tableaudebord202602.pdf)."
@@ -788,12 +788,12 @@ farmdroid_duree:
 
 propane_vrac_tvac:
   libelle: Propane en vrac, ≥ 2 000 L, TVAC
-  valeur: 0.9157
+  valeur: 0.9128
   unite: €/L
   statut: sourcé
-  date: 2026-11-27
+  date: 2026-11-30
   source: https://bestat.statbel.fgov.be/bestat/api/views/939c67bb-39fa-4f49-9d05-c446187bef1d/result/CSV
-  note: "Propane en vrac, au moins 2 000 L : moyenne des prix maximums officiels de novembre 2026 (27 jours publiés, jusqu'au 27/11/2026), TVA comprise, tarif officiel du SPF Économie publié par Statbel ; calculée par outils/maj_prix.py le 27/11/2026."
+  note: "Propane en vrac, au moins 2 000 L : moyenne des prix maximums officiels de novembre 2026 (30 jours publiés, jusqu'au 30/11/2026), TVA comprise, tarif officiel du SPF Économie publié par Statbel ; calculée par outils/maj_prix.py le 03/12/2026."
   scenario: true
   bas: 0.7313
   bas_note: "Février 2026 (avant-crise) : moyenne des 28 prix maximums officiels du mois, même source (https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=939c67bb-39fa-4f49-9d05-c446187bef1d)."
@@ -919,24 +919,24 @@ ensileuse_conso_l_ha:
 
 diesel_xtl_tvac:
   libelle: Diesel XTL (paraffinique, dont HVO100), prix maximum officiel à la pompe, TVAC
-  valeur: 3.3914
+  valeur: 3.3818
   unite: €/L
   statut: sourcé
-  date: 2026-11-27
+  date: 2026-11-30
   source: https://bestat.statbel.fgov.be/bestat/api/views/939c67bb-39fa-4f49-9d05-c446187bef1d/result/CSV
-  note: "Diesel XTL (de synthèse, dont HVO) à la pompe : moyenne des prix maximums officiels de novembre 2026 (27 jours publiés, jusqu'au 27/11/2026), TVA comprise, tarif officiel du SPF Économie publié par Statbel ; calculée par outils/maj_prix.py le 27/11/2026."
+  note: "Diesel XTL (de synthèse, dont HVO) à la pompe : moyenne des prix maximums officiels de novembre 2026 (30 jours publiés, jusqu'au 30/11/2026), TVA comprise, tarif officiel du SPF Économie publié par Statbel ; calculée par outils/maj_prix.py le 03/12/2026."
   scenario: true
   bas: 3.1996
   bas_note: "Février 2026 (avant-crise) : moyenne des 28 prix maximums officiels du mois, même source (https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=939c67bb-39fa-4f49-9d05-c446187bef1d)."
 
 diesel_b7_tvac:
   libelle: Diesel B7, prix maximum officiel à la pompe, TVAC
-  valeur: 2.3458
+  valeur: 2.3353
   unite: €/L
   statut: sourcé
-  date: 2026-11-27
+  date: 2026-11-30
   source: https://bestat.statbel.fgov.be/bestat/api/views/939c67bb-39fa-4f49-9d05-c446187bef1d/result/CSV
-  note: "Diesel routier B7 à la pompe : moyenne des prix maximums officiels de novembre 2026 (27 jours publiés, jusqu'au 27/11/2026), TVA comprise, tarif officiel du SPF Économie publié par Statbel ; calculée par outils/maj_prix.py le 27/11/2026."
+  note: "Diesel routier B7 à la pompe : moyenne des prix maximums officiels de novembre 2026 (30 jours publiés, jusqu'au 30/11/2026), TVA comprise, tarif officiel du SPF Économie publié par Statbel ; calculée par outils/maj_prix.py le 03/12/2026."
   scenario: true
   bas: 1.7291
   bas_note: "Février 2026 (avant-crise) : moyenne des 28 prix maximums officiels du mois, même source (https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=939c67bb-39fa-4f49-9d05-c446187bef1d)."
@@ -1413,12 +1413,12 @@ csa_surface_moyenne_2014:
 
 ble_prix:
   libelle: Blé tendre standard certifié Vegaplan (cotation indicative FEGRA)
-  valeur: 203.2
+  valeur: 204.1
   unite: €/t
   statut: sourcé
-  date: 2026-11-27
+  date: 2026-12-01
   source: https://fegra.be/home/agriculturalprices?lang=fr
-  note: "Moyenne des 17 cotations indicatives FEGRA/Synagra de novembre 2026 en blé standard certifié Vegaplan (jusqu'au 27/11/2026), export CSV de la page. Prix indicatifs, hors TVA, base de livraison non précisée ; le prix réel est fixé par le négociant. Calculée par outils/maj_prix.py le 27/11/2026."
+  note: "Moyenne des 19 cotations indicatives FEGRA/Synagra de novembre 2026 en blé standard certifié Vegaplan (jusqu'au 01/12/2026), export CSV de la page. Prix indicatifs, hors TVA, base de livraison non précisée ; le prix réel est fixé par le négociant. Calculée par outils/maj_prix.py le 03/12/2026."
   scenario: true
   bas: 157.7
   bas_note: "Février 2026 (avant-crise) : moyenne des 19 cotations FEGRA du mois, même source et même base."
